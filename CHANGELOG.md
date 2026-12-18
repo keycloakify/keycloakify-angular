@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file.
 
+**═══════════════════ v22.1.3 — released 2026-12-18 ═══════════════════**
+
 ## [2026-12-18] — Info and logout confirm pages no longer crash without a client
 
 **Type:** bugfix

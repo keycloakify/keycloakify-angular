@@ -4,6 +4,7 @@ import { ResourceInjectorService } from '@keycloakify/angular/lib/services/resou
 import type { KcContext } from '@keycloakify/angular/login/KcContext';
 import { catchError, forkJoin, of, switchMap } from 'rxjs';
 import type { Script } from '@keycloakify/angular/lib/models/script';
+import { loginThemeAuthCheckerPath } from 'keycloakify/bin/shared/loginTheme';
 
 @Injectable({
     providedIn: 'root'
@@ -62,7 +63,7 @@ export class LoginResourceInjectorService {
                 type: 'module',
                 id: 'authenticationSession',
                 textContent: [
-                    `import { startSessionPolling, checkAuthSession } from "${this.kcContext.url.resourcesPath}/js/authChecker.js";`,
+                    `import { startSessionPolling, checkAuthSession } from "${this.kcContext.url.resourcesPath}/${loginThemeAuthCheckerPath}";`,
                     ``,
                     `startSessionPolling("${this.kcContext.url.ssoLoginInOtherTabsUrl}");`,
                     this.kcContext.authenticationSession === undefined

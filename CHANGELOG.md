@@ -2,6 +2,49 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2026-12-18] — Info and logout confirm pages no longer crash without a client
+
+**Type:** bugfix
+**Ref:** https://github.com/keycloakify/keycloakify/pull/1081
+
+### Changes
+
+- **`kc-info` and `kc-logout-confirm` check `client` before reading `client.baseUrl`** for the "Back to application"
+  link, as the React pages do since keycloakify 11.16.5. Keycloak can render these pages without a client (for
+  example a logout started outside any application), and the templates threw a `TypeError` on `client.baseUrl`.
+- The guard is `client && client.baseUrl` rather than `client?.baseUrl`: `KcContext` still types `client` as
+  required, so an optional chain would raise the NG8107 extended diagnostic under `strictTemplates`.
+- Verified: `pnpm build`, with no warnings.
+
+### Files modified
+
+- `src/login/pages/info/info.component.html` — `client` guarded before `client.baseUrl`
+- `src/login/pages/logout-confirm/logout-confirm.component.html` — `client` guarded before `client.baseUrl`
+
+## [2026-12-18] — Session polling loads Keycloakify's auth checker
+
+**Type:** bugfix
+
+### Changes
+
+- **The login template imports `js/keycloakify-authChecker.js`**, the auth checker Keycloakify ships in the theme,
+  through its `loginThemeAuthCheckerPath` constant, as the React template does. It imported `js/authChecker.js`,
+  which Keycloakify leaves to Keycloak's base theme: in Keycloak the pages ran the base theme's script instead of
+  Keycloakify's, and in Storybook, where there is no base theme, the import failed with a 404.
+- **`keycloakify` raised to `^11.16.7`** (peer and dev dependency): the first release that exports
+  `keycloakify/bin/shared/loginTheme`.
+- **Rebuild the login theme before upgrading to Keycloak 27**: Keycloak 27 removed the `keycloak` login theme that
+  themes built with keycloakify 11.16.5 or earlier extend. Since 11.16.7 keycloakify builds them on `parent=base`
+  and restores the social icons and the styling of the pages Keycloak renders itself.
+- Verified: `pnpm build` (the fesm imports the constant) and `pnpm lint`.
+
+### Files modified
+
+- `src/login/services/login-resource-injector/login-resource-injector.service.ts` — auth checker path from
+  `loginThemeAuthCheckerPath`
+- `src/package.json` — `keycloakify` peer `^11.16.7`
+- `package.json`, `pnpm-lock.yaml` — `keycloakify` dev dependency `^11.16.7`
+
 **═══════════════════ v22.1.2 — released 2026-11-23 ═══════════════════**
 
 ## [2026-11-23] — Build scripts cleanup

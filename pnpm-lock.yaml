@@ -242,8 +242,8 @@ importers:
         specifier: ^9.1.7
         version: 9.1.7
       keycloakify:
-        specifier: ^11.16.4
-        version: 11.16.4
+        specifier: ^11.16.7
+        version: 11.16.7
       npm-check-updates:
         specifier: ^23.1.1
         version: 23.1.1
@@ -4802,8 +4802,8 @@ packages:
   karma-source-map-support@1.4.0:
     resolution: {integrity: sha512-RsBECncGO17KAoJCYXjv+ckIz+Ii9NCi+9enk+rq6XC81ezYkb4/RHE6CTXdA7IOJqoF3wcaLfVG0CPmE5ca6A==}
 
-  keycloakify@11.16.4:
-    resolution: {integrity: sha512-WZbV+U0Ai4hrftPCuSy2y4YpQ9G755fSQS8ibakCdQFedY7BLFCyvzXxaKfzti5Gj754WJrG8rbS1gK15yhnCg==}
+  keycloakify@11.16.7:
+    resolution: {integrity: sha512-FUyVAHDb/Rm8i1q4qC1reArvDJpJGTpLrmogdiOtO5vrRuuvWeONhiMGmjKiGpG0XMAc8dtuBRnKnDUvd/edzg==}
     hasBin: true
 
   keyv@5.6.0:
@@ -11055,7 +11055,7 @@ snapshots:
     dependencies:
       source-map-support: 0.5.21
 
-  keycloakify@11.16.4:
+  keycloakify@11.16.7:
     dependencies:
       tsafe: 1.8.12
 

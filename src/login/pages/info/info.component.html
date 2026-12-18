@@ -30,7 +30,7 @@
                 >
                 </a>
             </p>
-        } @else if (client.baseUrl) {
+        } @else if (client && client.baseUrl) {
             <p>
                 <a
                     [href]="client.baseUrl"

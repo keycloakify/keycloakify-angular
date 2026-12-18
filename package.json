@@ -51,7 +51,7 @@
         "eslint-plugin-prettier": "^5.5.7",
         "eslint-plugin-unused-imports": "^4.4.1",
         "husky": "^9.1.7",
-        "keycloakify": "^11.16.4",
+        "keycloakify": "^11.16.7",
         "npm-check-updates": "^23.1.1",
         "prettier": "^3.10.1",
         "rxjs": "^7.8.2",

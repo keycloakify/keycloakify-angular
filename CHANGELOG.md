@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file.
 
+**═══════════════════ v22.1.4 — released 2026-12-21 ═══════════════════**
+
 ## [2026-12-21] — Dev dependency security fixes
 
 **Type:** chore

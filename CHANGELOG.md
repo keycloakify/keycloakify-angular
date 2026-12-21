@@ -2,6 +2,21 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2026-12-21] — Dependency update
+
+**Type:** chore
+
+### Changes
+
+- **Angular peer dependencies raised to `^22.3.4`** (`@angular/core`, `@angular/common`, `@angular/platform-browser`).
+- Dev dependencies: Angular 22.3.4 (CLI and build 22.3.2), Storybook 11 (the stories only use the `Meta`, `StoryObj`
+  and `StoryContext` types, unchanged), pnpm 12.30.1. No library code changes.
+
+### Files modified
+
+- `src/package.json` — Angular peer dependency ranges
+- `package.json`, `pnpm-lock.yaml` — dev dependency bumps, `packageManager`
+
 **═══════════════════ v22.1.3 — released 2026-12-18 ═══════════════════**
 
 ## [2026-12-18] — Info and logout confirm pages no longer crash without a client

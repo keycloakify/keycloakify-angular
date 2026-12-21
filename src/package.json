@@ -100,9 +100,9 @@
     },
     "peerDependencies": {
         "keycloakify": "^11.16.7",
-        "@angular/core": "^22.3.0",
-        "@angular/common": "^22.3.0",
-        "@angular/platform-browser": "^22.3.0"
+        "@angular/core": "^22.3.4",
+        "@angular/common": "^22.3.4",
+        "@angular/platform-browser": "^22.3.4"
     },
     "dependencies": {
         "tsafe": "^1.8.12"

@@ -2,6 +2,24 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2026-12-21] — Dev dependency security fixes
+
+**Type:** chore
+
+### Changes
+
+- Dev dependencies only, no library code changes: `pnpm audit` goes from 53 to 5 vulnerabilities.
+- Transitive dependencies refreshed (`pnpm audit --fix=update`) and the lockfile deduplicated (`pnpm dedupe`).
+- **`@angular-devkit/build-angular` `^22.3.2` added as a dev dependency**: Storybook's peer dependency on it was
+  auto-installed at 21.2.29, which pulled in vulnerable `vite`, `webpack-dev-server`/`sockjs`, `semver` and `uuid`.
+- Still open upstream: `http-proxy-middleware` 4.2.1, `terser` 5.51.2, `css-what` 6.2.2.
+- Verified: `pnpm build`.
+
+### Files modified
+
+- `package.json` — `@angular-devkit/build-angular` dev dependency
+- `pnpm-lock.yaml` — refreshed and deduplicated
+
 ## [2026-12-21] — Dependency update
 
 **Type:** chore

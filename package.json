@@ -30,6 +30,7 @@
         "src"
     ],
     "devDependencies": {
+        "@angular-devkit/build-angular": "^22.3.2",
         "@angular/build": "^22.3.2",
         "@angular/cli": "^22.3.2",
         "@angular/common": "^22.3.4",

@@ -190,7 +190,7 @@ importers:
     devDependencies:
       '@angular-devkit/build-angular':
         specifier: ^22.3.2
-        version: 22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(@types/node@26.6.12)(chokidar@6.0.1)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(html-webpack-plugin@5.6.6(webpack@5.112.2(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32)))(jiti@2.7.0)(lightningcss@1.33.0)(oxc-resolver@11.21.2)(sass-embedded@1.108.2)(sass@1.108.2)(supports-color@8.1.1)(tsx@4.23.16)(typescript@6.0.3)
+        version: 22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(@types/node@26.6.12)(chokidar@6.0.1)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(html-webpack-plugin@5.6.6(webpack@5.112.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32)))(jiti@2.7.0)(lightningcss@1.33.0)(oxc-resolver@11.21.2)(sass-embedded@1.108.2)(sass@1.108.2)(supports-color@8.1.1)(tsx@4.23.16)(typescript@6.0.3)
       '@angular/build':
         specifier: ^22.3.2
         version: 22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(@types/node@26.6.12)(istanbul-lib-instrument@6.0.3(supports-color@8.1.1))(jiti@2.7.0)(less@4.9.1(supports-color@8.1.1))(oxc-resolver@11.21.2)(postcss@8.5.32)(supports-color@8.1.1)(terser@5.51.4)(tslib@2.9.1)(tsx@4.23.16)(typescript@6.0.3)
@@ -217,7 +217,7 @@ importers:
         version: 10.0.1(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
       '@storybook/angular':
         specifier: ^11.0.7
-        version: 11.0.7(eacd8e6f9c0458afd04994eb32549b85)
+        version: 11.0.7(5161e77c0bd211864420c2408f815c68)
       '@types/node':
         specifier: ^26.6.12
         version: 26.6.12
@@ -256,7 +256,7 @@ importers:
         version: 9.1.7
       keycloakify:
         specifier: ^11.16.7
-        version: 11.16.7
+        version: 11.16.8
       npm-check-updates:
         specifier: ^23.1.1
         version: 23.1.1
@@ -4008,8 +4008,8 @@ packages:
   karma-source-map-support@1.4.0:
     resolution: {integrity: sha512-RsBECncGO17KAoJCYXjv+ckIz+Ii9NCi+9enk+rq6XC81ezYkb4/RHE6CTXdA7IOJqoF3wcaLfVG0CPmE5ca6A==}
 
-  keycloakify@11.16.7:
-    resolution: {integrity: sha512-FUyVAHDb/Rm8i1q4qC1reArvDJpJGTpLrmogdiOtO5vrRuuvWeONhiMGmjKiGpG0XMAc8dtuBRnKnDUvd/edzg==}
+  keycloakify@11.16.8:
+    resolution: {integrity: sha512-iMlUNoDi+0LjPEEBQsWZXahLsKFpw5iD3vJP+oeHTJ5MpPv8NN7jMzbbj16YMLRBgCQOOCWvRnjxs/qwRdT1Sw==}
     hasBin: true
 
   keyv@5.6.0:
@@ -5510,7 +5510,7 @@ snapshots:
     transitivePeerDependencies:
       - chokidar
 
-  '@angular-devkit/build-angular@22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(@types/node@26.6.12)(chokidar@6.0.1)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(html-webpack-plugin@5.6.6(webpack@5.112.2(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32)))(jiti@2.7.0)(lightningcss@1.33.0)(oxc-resolver@11.21.2)(sass-embedded@1.108.2)(sass@1.108.2)(supports-color@8.1.1)(tsx@4.23.16)(typescript@6.0.3)':
+  '@angular-devkit/build-angular@22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(@types/node@26.6.12)(chokidar@6.0.1)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(html-webpack-plugin@5.6.6(webpack@5.112.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32)))(jiti@2.7.0)(lightningcss@1.33.0)(oxc-resolver@11.21.2)(sass-embedded@1.108.2)(sass@1.108.2)(supports-color@8.1.1)(tsx@4.23.16)(typescript@6.0.3)':
     dependencies:
       '@ampproject/remapping': 2.3.0
       '@angular-devkit/architect': 0.2203.2(chokidar@6.0.1)
@@ -5565,7 +5565,7 @@ snapshots:
       webpack-dev-middleware: 8.6.0(webpack@5.112.2(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32))
       webpack-dev-server: 6.1.0(supports-color@8.1.1)(webpack@5.112.2(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32))
       webpack-merge: 6.0.1
-      webpack-subresource-integrity: 5.1.0(html-webpack-plugin@5.6.6(webpack@5.112.2(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32)))(webpack@5.112.2(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32))
+      webpack-subresource-integrity: 5.1.0(html-webpack-plugin@5.6.6(webpack@5.112.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32)))(webpack@5.112.2(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32))
     optionalDependencies:
       '@angular/core': 22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)
       '@angular/platform-browser': 22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))
@@ -7750,10 +7750,10 @@ snapshots:
     transitivePeerDependencies:
       - chokidar
 
-  '@storybook/angular@11.0.7(eacd8e6f9c0458afd04994eb32549b85)':
+  '@storybook/angular@11.0.7(5161e77c0bd211864420c2408f815c68)':
     dependencies:
       '@angular-devkit/architect': 0.2203.2(chokidar@6.0.1)
-      '@angular-devkit/build-angular': 22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(@types/node@26.6.12)(chokidar@6.0.1)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(html-webpack-plugin@5.6.6(webpack@5.112.2(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32)))(jiti@2.7.0)(lightningcss@1.33.0)(oxc-resolver@11.21.2)(sass-embedded@1.108.2)(sass@1.108.2)(supports-color@8.1.1)(tsx@4.23.16)(typescript@6.0.3)
+      '@angular-devkit/build-angular': 22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(@types/node@26.6.12)(chokidar@6.0.1)(clean-css@5.3.3)(html-minifier-terser@6.1.0)(html-webpack-plugin@5.6.6(webpack@5.112.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32)))(jiti@2.7.0)(lightningcss@1.33.0)(oxc-resolver@11.21.2)(sass-embedded@1.108.2)(sass@1.108.2)(supports-color@8.1.1)(tsx@4.23.16)(typescript@6.0.3)
       '@angular-devkit/core': 22.3.2(chokidar@6.0.1)
       '@angular/common': 22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/compiler': 22.3.4
@@ -9056,17 +9056,6 @@ snapshots:
     optionalDependencies:
       webpack: 5.112.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32)
 
-  html-webpack-plugin@5.6.6(webpack@5.112.2(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32)):
-    dependencies:
-      '@types/html-minifier-terser': 6.1.0
-      html-minifier-terser: 6.1.0
-      lodash: 4.18.1
-      pretty-error: 4.0.0
-      tapable: 2.3.3
-    optionalDependencies:
-      webpack: 5.112.2(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32)
-    optional: true
-
   htmlparser2@12.0.0:
     dependencies:
       domelementtype: 3.0.0
@@ -9279,7 +9268,7 @@ snapshots:
     dependencies:
       source-map-support: 0.5.21
 
-  keycloakify@11.16.7:
+  keycloakify@11.16.8:
     dependencies:
       tsafe: 1.8.12
 
@@ -10669,12 +10658,12 @@ snapshots:
 
   webpack-sources@3.7.0: {}
 
-  webpack-subresource-integrity@5.1.0(html-webpack-plugin@5.6.6(webpack@5.112.2(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32)))(webpack@5.112.2(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32)):
+  webpack-subresource-integrity@5.1.0(html-webpack-plugin@5.6.6(webpack@5.112.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32)))(webpack@5.112.2(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32)):
     dependencies:
       typed-assert: 1.0.9
       webpack: 5.112.2(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32)
     optionalDependencies:
-      html-webpack-plugin: 5.6.6(webpack@5.112.2(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32))
+      html-webpack-plugin: 5.6.6(webpack@5.112.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32))
 
   webpack-virtual-modules@0.6.2: {}
 
